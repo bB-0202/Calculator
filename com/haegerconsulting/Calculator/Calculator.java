@@ -1,3 +1,5 @@
+package com.haegerconsulting.Calculator;
+
 import com.haegerconsulting.calculatorengines.Adder;
 
 public class Calculator {
