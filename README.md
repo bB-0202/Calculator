@@ -2,7 +2,7 @@
 
 Ever wondered what 23 + 42 really equals?
 
-Look now further! Just execute those two lines:
+Look no further! Just execute those two lines:
 ``` 
 javac Calculator.java
 java Calculator
@@ -10,3 +10,11 @@ java Calculator
 and You will know the result very soon.
 
 All of this made possible by the magic that are packages.
+
+## NEW in This Version
+
+In case Your addition curiosity is boundless, You can also add virtually any integer values. Just supply two values in the call, like so:
+```
+java Calculator 77 99
+```
+and the result of that addition will be supplied to You in no time!
