@@ -4,8 +4,8 @@ Ever wondered what 23 + 42 really equals?
 
 Look now further! Just execute those two lines:
 ``` 
-javac SimpleAddition.java
-java SimpleAddition
+javac Calculator.java
+java Calculator
 ```
 and You will know the result very soon.
 

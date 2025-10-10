@@ -2,7 +2,18 @@ package com.haegerconsulting.calculatorengines;
 
 public class Adder {
 
-    public static int addTwoNumbers(int x, int y) {
-        return x + y;
+    private int a;
+    private int b;
+
+    public void setFirstVariable(int value) {
+        a = value;
+    }
+
+    public void setSecondVariable(int value) {
+        b = value;
+    }
+
+    public int addAll() {
+        return a + b;
     }
 }
