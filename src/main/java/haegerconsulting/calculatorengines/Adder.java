@@ -1,4 +1,4 @@
-package com.haegerconsulting.calculatorengines;
+package haegerconsulting.calculatorengines;
 
 public class Adder {
 
